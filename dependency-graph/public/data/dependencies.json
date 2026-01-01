@@ -1,0 +1,3203 @@
+{
+  "nodes": [
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/[lang]/about/cn/page.tsx",
+      "path": "app/[lang]/about/cn/page.tsx",
+      "name": "page",
+      "type": "tsx",
+      "category": "app",
+      "color": "#3b82f6",
+      "size": 41.7,
+      "imports": [],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/[lang]/about/ja/page.tsx",
+      "path": "app/[lang]/about/ja/page.tsx",
+      "name": "page",
+      "type": "tsx",
+      "category": "app",
+      "color": "#3b82f6",
+      "size": 43.3,
+      "imports": [],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/[lang]/about/page.tsx",
+      "path": "app/[lang]/about/page.tsx",
+      "name": "page",
+      "type": "tsx",
+      "category": "app",
+      "color": "#3b82f6",
+      "size": 45.4,
+      "imports": [],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/[lang]/layout.tsx",
+      "path": "app/[lang]/layout.tsx",
+      "name": "layout",
+      "type": "tsx",
+      "category": "app",
+      "color": "#3b82f6",
+      "size": 17.3,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/contexts/diagram-context.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-dictionary.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/i18n/config.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/i18n/dictionaries.ts"
+      ],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/[lang]/page.tsx",
+      "path": "app/[lang]/page.tsx",
+      "name": "page",
+      "type": "tsx",
+      "category": "app",
+      "color": "#3b82f6",
+      "size": 28.5,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/settings-dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/resizable.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/contexts/diagram-context.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/i18n/config.ts"
+      ],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/api/chat/route.ts",
+      "path": "app/api/chat/route.ts",
+      "name": "route",
+      "type": "ts",
+      "category": "api",
+      "color": "#06b6d4",
+      "size": 85.9,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/ai-providers.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/cached-responses.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/dynamo-quota-manager.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/langfuse.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/system-prompts.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/user-id.ts"
+      ],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/api/config/route.ts",
+      "path": "app/api/config/route.ts",
+      "name": "route",
+      "type": "ts",
+      "category": "api",
+      "color": "#06b6d4",
+      "size": 1.1,
+      "imports": [],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/api/log-feedback/route.ts",
+      "path": "app/api/log-feedback/route.ts",
+      "name": "route",
+      "type": "ts",
+      "category": "api",
+      "color": "#06b6d4",
+      "size": 11.8,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/langfuse.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/user-id.ts"
+      ],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/api/log-save/route.ts",
+      "path": "app/api/log-save/route.ts",
+      "name": "route",
+      "type": "ts",
+      "category": "api",
+      "color": "#06b6d4",
+      "size": 7.7,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/langfuse.ts"
+      ],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/api/validate-model/route.ts",
+      "path": "app/api/validate-model/route.ts",
+      "name": "route",
+      "type": "ts",
+      "category": "api",
+      "color": "#06b6d4",
+      "size": 31.8,
+      "imports": [],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/api/verify-access-code/route.ts",
+      "path": "app/api/verify-access-code/route.ts",
+      "name": "route",
+      "type": "ts",
+      "category": "api",
+      "color": "#06b6d4",
+      "size": 3.3,
+      "imports": [],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/manifest.ts",
+      "path": "app/manifest.ts",
+      "name": "manifest",
+      "type": "ts",
+      "category": "app",
+      "color": "#3b82f6",
+      "size": 2.9,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/base-path.ts"
+      ],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/robots.ts",
+      "path": "app/robots.ts",
+      "name": "robots",
+      "type": "ts",
+      "category": "app",
+      "color": "#3b82f6",
+      "size": 1.3,
+      "imports": [],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/sitemap.ts",
+      "path": "app/sitemap.ts",
+      "name": "sitemap",
+      "type": "ts",
+      "category": "app",
+      "color": "#3b82f6",
+      "size": 1.9,
+      "imports": [],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ai-elements/model-selector.tsx",
+      "path": "components/ai-elements/model-selector.tsx",
+      "name": "model-selector",
+      "type": "tsx",
+      "category": "components",
+      "color": "#10b981",
+      "size": 17.1,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/command.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-selector.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ai-elements/reasoning.tsx",
+      "path": "components/ai-elements/reasoning.tsx",
+      "name": "reasoning",
+      "type": "tsx",
+      "category": "components",
+      "color": "#10b981",
+      "size": 18.7,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/collapsible.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ai-elements/shimmer.tsx"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-message-display.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ai-elements/shimmer.tsx",
+      "path": "components/ai-elements/shimmer.tsx",
+      "name": "shimmer",
+      "type": "tsx",
+      "category": "components",
+      "color": "#10b981",
+      "size": 6.5,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ai-elements/reasoning.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/button-with-tooltip.tsx",
+      "path": "components/button-with-tooltip.tsx",
+      "name": "button-with-tooltip",
+      "type": "tsx",
+      "category": "components",
+      "color": "#10b981",
+      "size": 3.7,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/button.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/tooltip.tsx"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-input.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-selector.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-example-panel.tsx",
+      "path": "components/chat-example-panel.tsx",
+      "name": "chat-example-panel",
+      "type": "tsx",
+      "category": "components",
+      "color": "#10b981",
+      "size": 22,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-dictionary.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/base-path.ts"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-message-display.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-input.tsx",
+      "path": "components/chat-input.tsx",
+      "name": "chat-input",
+      "type": "tsx",
+      "category": "components",
+      "color": "#10b981",
+      "size": 47.3,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/button-with-tooltip.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/error-toast.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/history-dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-selector.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/reset-warning-modal.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/save-dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/button.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/textarea.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/contexts/diagram-context.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-dictionary.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/i18n/utils.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/pdf-utils.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/file-preview-list.tsx"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-message-display.tsx",
+      "path": "components/chat-message-display.tsx",
+      "name": "chat-message-display",
+      "type": "tsx",
+      "category": "components",
+      "color": "#10b981",
+      "size": 152.2,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ai-elements/reasoning.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/scroll-area.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-dictionary.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/base-path.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-example-panel.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/code-block.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/contexts/diagram-context.tsx"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx",
+      "path": "components/chat-panel.tsx",
+      "name": "chat-panel",
+      "type": "tsx",
+      "category": "components",
+      "color": "#10b981",
+      "size": 109.8,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/button-with-tooltip.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-input.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-config-dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/reset-warning-modal.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/settings-dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/contexts/diagram-context.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-diagram-tool-handlers.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-dictionary.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-model-config.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/base-path.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/cached-responses.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/i18n/utils.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/pdf-utils.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/use-file-processor.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/use-quota-manager.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-message-display.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/dev-xml-simulator.tsx"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/[lang]/page.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/contexts/diagram-context.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/code-block.tsx",
+      "path": "components/code-block.tsx",
+      "name": "code-block",
+      "type": "tsx",
+      "category": "components",
+      "color": "#10b981",
+      "size": 5.4,
+      "imports": [],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-message-display.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/dev-xml-simulator.tsx",
+      "path": "components/dev-xml-simulator.tsx",
+      "name": "dev-xml-simulator",
+      "type": "tsx",
+      "category": "components",
+      "color": "#10b981",
+      "size": 36.4,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-dictionary.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/error-toast.tsx",
+      "path": "components/error-toast.tsx",
+      "name": "error-toast",
+      "type": "tsx",
+      "category": "components",
+      "color": "#10b981",
+      "size": 4.5,
+      "imports": [],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-input.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/file-preview-list.tsx",
+      "path": "components/file-preview-list.tsx",
+      "name": "file-preview-list",
+      "type": "tsx",
+      "category": "components",
+      "color": "#10b981",
+      "size": 18.5,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-dictionary.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/pdf-utils.ts"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-input.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/history-dialog.tsx",
+      "path": "components/history-dialog.tsx",
+      "name": "history-dialog",
+      "type": "tsx",
+      "category": "components",
+      "color": "#10b981",
+      "size": 11.5,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/button.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/contexts/diagram-context.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-dictionary.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/i18n/utils.ts"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-input.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-config-dialog.tsx",
+      "path": "components/model-config-dialog.tsx",
+      "name": "model-config-dialog",
+      "type": "tsx",
+      "category": "components",
+      "color": "#10b981",
+      "size": 158.9,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/alert-dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/button.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/input.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/label.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/scroll-area.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/select.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/switch.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-dictionary.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/i18n/utils.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/types/model-config.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-selector.tsx",
+      "path": "components/model-selector.tsx",
+      "name": "model-selector",
+      "type": "tsx",
+      "category": "components",
+      "color": "#10b981",
+      "size": 30.4,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ai-elements/model-selector.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/button-with-tooltip.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-dictionary.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-input.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/quota-limit-toast.tsx",
+      "path": "components/quota-limit-toast.tsx",
+      "name": "quota-limit-toast",
+      "type": "tsx",
+      "category": "components",
+      "color": "#10b981",
+      "size": 12.6,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-dictionary.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/i18n/utils.ts"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/use-quota-manager.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/reset-warning-modal.tsx",
+      "path": "components/reset-warning-modal.tsx",
+      "name": "reset-warning-modal",
+      "type": "tsx",
+      "category": "components",
+      "color": "#10b981",
+      "size": 5.1,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/button.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-dictionary.ts"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-input.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/save-dialog.tsx",
+      "path": "components/save-dialog.tsx",
+      "name": "save-dialog",
+      "type": "tsx",
+      "category": "components",
+      "color": "#10b981",
+      "size": 14.7,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/button.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/input.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/select.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-dictionary.ts"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-input.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/settings-dialog.tsx",
+      "path": "components/settings-dialog.tsx",
+      "name": "settings-dialog",
+      "type": "tsx",
+      "category": "components",
+      "color": "#10b981",
+      "size": 43.1,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/button.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/input.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/label.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/select.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/switch.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-dictionary.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/base-path.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/i18n/config.ts"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/[lang]/page.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/alert-dialog.tsx",
+      "path": "components/ui/alert-dialog.tsx",
+      "name": "alert-dialog",
+      "type": "tsx",
+      "category": "components",
+      "color": "#10b981",
+      "size": 15.8,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/button.tsx"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-config-dialog.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/button.tsx",
+      "path": "components/ui/button.tsx",
+      "name": "button",
+      "type": "tsx",
+      "category": "components",
+      "color": "#10b981",
+      "size": 6,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/button-with-tooltip.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-input.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/history-dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-config-dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/reset-warning-modal.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/save-dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/settings-dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/alert-dialog.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/card.tsx",
+      "path": "components/ui/card.tsx",
+      "name": "card",
+      "type": "tsx",
+      "category": "components",
+      "color": "#10b981",
+      "size": 9.3,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts"
+      ],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/collapsible.tsx",
+      "path": "components/ui/collapsible.tsx",
+      "name": "collapsible",
+      "type": "tsx",
+      "category": "components",
+      "color": "#10b981",
+      "size": 3.4,
+      "imports": [],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ai-elements/reasoning.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/command.tsx",
+      "path": "components/ui/command.tsx",
+      "name": "command",
+      "type": "tsx",
+      "category": "components",
+      "color": "#10b981",
+      "size": 19.2,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/dialog.tsx"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ai-elements/model-selector.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/dialog.tsx",
+      "path": "components/ui/dialog.tsx",
+      "name": "dialog",
+      "type": "tsx",
+      "category": "components",
+      "color": "#10b981",
+      "size": 16.4,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ai-elements/model-selector.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/history-dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-config-dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/reset-warning-modal.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/save-dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/settings-dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/command.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/input.tsx",
+      "path": "components/ui/input.tsx",
+      "name": "input",
+      "type": "tsx",
+      "category": "components",
+      "color": "#10b981",
+      "size": 4.3,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-config-dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/save-dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/settings-dialog.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/label.tsx",
+      "path": "components/ui/label.tsx",
+      "name": "label",
+      "type": "tsx",
+      "category": "components",
+      "color": "#10b981",
+      "size": 2.5,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-config-dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/settings-dialog.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/popover.tsx",
+      "path": "components/ui/popover.tsx",
+      "name": "popover",
+      "type": "tsx",
+      "category": "components",
+      "color": "#10b981",
+      "size": 4.9,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts"
+      ],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/resizable.tsx",
+      "path": "components/ui/resizable.tsx",
+      "name": "resizable",
+      "type": "tsx",
+      "category": "components",
+      "color": "#10b981",
+      "size": 5.7,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/[lang]/page.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/scroll-area.tsx",
+      "path": "components/ui/scroll-area.tsx",
+      "name": "scroll-area",
+      "type": "tsx",
+      "category": "components",
+      "color": "#10b981",
+      "size": 5.9,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-message-display.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-config-dialog.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/select.tsx",
+      "path": "components/ui/select.tsx",
+      "name": "select",
+      "type": "tsx",
+      "category": "components",
+      "color": "#10b981",
+      "size": 18.8,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-config-dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/save-dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/settings-dialog.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/switch.tsx",
+      "path": "components/ui/switch.tsx",
+      "name": "switch",
+      "type": "tsx",
+      "category": "components",
+      "color": "#10b981",
+      "size": 3.2,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-config-dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/settings-dialog.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/textarea.tsx",
+      "path": "components/ui/textarea.tsx",
+      "name": "textarea",
+      "type": "tsx",
+      "category": "components",
+      "color": "#10b981",
+      "size": 1.9,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-input.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/tooltip.tsx",
+      "path": "components/ui/tooltip.tsx",
+      "name": "tooltip",
+      "type": "tsx",
+      "category": "components",
+      "color": "#10b981",
+      "size": 6.2,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/button-with-tooltip.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/contexts/diagram-context.tsx",
+      "path": "contexts/diagram-context.tsx",
+      "name": "diagram-context",
+      "type": "tsx",
+      "category": "contexts",
+      "color": "#ec4899",
+      "size": 37.7,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/base-path.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/[lang]/layout.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/[lang]/page.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-input.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-message-display.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/history-dialog.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/dependency-graph/app/layout.tsx",
+      "path": "dependency-graph/app/layout.tsx",
+      "name": "layout",
+      "type": "tsx",
+      "category": "default",
+      "color": "#64748b",
+      "size": 2,
+      "imports": [],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/dependency-graph/app/page.tsx",
+      "path": "dependency-graph/app/page.tsx",
+      "name": "page",
+      "type": "tsx",
+      "category": "default",
+      "color": "#64748b",
+      "size": 8.5,
+      "imports": [],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/dependency-graph/components/Controls.tsx",
+      "path": "dependency-graph/components/Controls.tsx",
+      "name": "Controls",
+      "type": "tsx",
+      "category": "default",
+      "color": "#64748b",
+      "size": 16.4,
+      "imports": [],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/dependency-graph/components/Edges.tsx",
+      "path": "dependency-graph/components/Edges.tsx",
+      "name": "Edges",
+      "type": "tsx",
+      "category": "default",
+      "color": "#64748b",
+      "size": 21.7,
+      "imports": [],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/dependency-graph/components/Scene.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/dependency-graph/components/HoverTooltip.tsx",
+      "path": "dependency-graph/components/HoverTooltip.tsx",
+      "name": "HoverTooltip",
+      "type": "tsx",
+      "category": "default",
+      "color": "#64748b",
+      "size": 23,
+      "imports": [],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/dependency-graph/components/Scene.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/dependency-graph/components/Nodes.tsx",
+      "path": "dependency-graph/components/Nodes.tsx",
+      "name": "Nodes",
+      "type": "tsx",
+      "category": "default",
+      "color": "#64748b",
+      "size": 29.7,
+      "imports": [],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/dependency-graph/components/Scene.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/dependency-graph/components/Scene.tsx",
+      "path": "dependency-graph/components/Scene.tsx",
+      "name": "Scene",
+      "type": "tsx",
+      "category": "default",
+      "color": "#64748b",
+      "size": 17.2,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/dependency-graph/components/Nodes.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/dependency-graph/components/Edges.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/dependency-graph/components/HoverTooltip.tsx"
+      ],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/dependency-graph/lib/LayoutEngine.ts",
+      "path": "dependency-graph/lib/LayoutEngine.ts",
+      "name": "LayoutEngine",
+      "type": "ts",
+      "category": "default",
+      "color": "#64748b",
+      "size": 42.3,
+      "imports": [],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/dependency-graph/lib/store.ts",
+      "path": "dependency-graph/lib/store.ts",
+      "name": "store",
+      "type": "ts",
+      "category": "default",
+      "color": "#64748b",
+      "size": 9.9,
+      "imports": [],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/dependency-graph/next-env.d.ts",
+      "path": "dependency-graph/next-env.d.ts",
+      "name": "next-env.d",
+      "type": "ts",
+      "category": "default",
+      "color": "#64748b",
+      "size": 1,
+      "imports": [],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/dependency-graph/next.config.js",
+      "path": "dependency-graph/next.config.js",
+      "name": "next.config",
+      "type": "js",
+      "category": "default",
+      "color": "#64748b",
+      "size": 1.3,
+      "imports": [],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/edge-functions/api/edgeai/chat/completions.ts",
+      "path": "edge-functions/api/edgeai/chat/completions.ts",
+      "name": "completions",
+      "type": "ts",
+      "category": "default",
+      "color": "#64748b",
+      "size": 27.1,
+      "imports": [],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/electron.d.ts",
+      "path": "electron/electron.d.ts",
+      "name": "electron.d",
+      "type": "ts",
+      "category": "electron",
+      "color": "#6366f1",
+      "size": 7.5,
+      "imports": [],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/app-menu.ts",
+      "path": "electron/main/app-menu.ts",
+      "name": "app-menu",
+      "type": "ts",
+      "category": "electron",
+      "color": "#6366f1",
+      "size": 24.2,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/config-manager.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/next-server.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/settings-window.ts"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/index.ts"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/config-manager.ts",
+      "path": "electron/main/config-manager.ts",
+      "name": "config-manager",
+      "type": "ts",
+      "category": "electron",
+      "color": "#6366f1",
+      "size": 46.1,
+      "imports": [],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/app-menu.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/index.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/ipc-handlers.ts"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/env-loader.ts",
+      "path": "electron/main/env-loader.ts",
+      "name": "env-loader",
+      "type": "ts",
+      "category": "electron",
+      "color": "#6366f1",
+      "size": 6.8,
+      "imports": [],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/index.ts"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/index.ts",
+      "path": "electron/main/index.ts",
+      "name": "index",
+      "type": "ts",
+      "category": "electron",
+      "color": "#6366f1",
+      "size": 10.6,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/app-menu.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/config-manager.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/env-loader.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/ipc-handlers.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/next-server.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/settings-window.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/window-manager.ts"
+      ],
+      "importedBy": [],
+      "childFiles": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/app-menu.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/config-manager.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/env-loader.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/index.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/ipc-handlers.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/next-server.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/port-manager.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/settings-window.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/window-manager.ts"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/ipc-handlers.ts",
+      "path": "electron/main/ipc-handlers.ts",
+      "name": "ipc-handlers",
+      "type": "ts",
+      "category": "electron",
+      "color": "#6366f1",
+      "size": 21.3,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/config-manager.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/next-server.ts"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/index.ts"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/next-server.ts",
+      "path": "electron/main/next-server.ts",
+      "name": "next-server",
+      "type": "ts",
+      "category": "electron",
+      "color": "#6366f1",
+      "size": 16.2,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/port-manager.ts"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/app-menu.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/index.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/ipc-handlers.ts"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/port-manager.ts",
+      "path": "electron/main/port-manager.ts",
+      "name": "port-manager",
+      "type": "ts",
+      "category": "electron",
+      "color": "#6366f1",
+      "size": 11.8,
+      "imports": [],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/next-server.ts"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/settings-window.ts",
+      "path": "electron/main/settings-window.ts",
+      "name": "settings-window",
+      "type": "ts",
+      "category": "electron",
+      "color": "#6366f1",
+      "size": 7.9,
+      "imports": [],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/app-menu.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/index.ts"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/window-manager.ts",
+      "path": "electron/main/window-manager.ts",
+      "name": "window-manager",
+      "type": "ts",
+      "category": "electron",
+      "color": "#6366f1",
+      "size": 8.5,
+      "imports": [],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/index.ts"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/preload/index.ts",
+      "path": "electron/preload/index.ts",
+      "name": "index",
+      "type": "ts",
+      "category": "electron",
+      "color": "#6366f1",
+      "size": 2.5,
+      "imports": [],
+      "importedBy": [],
+      "childFiles": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/preload/index.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/preload/settings.ts"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/preload/settings.ts",
+      "path": "electron/preload/settings.ts",
+      "name": "settings",
+      "type": "ts",
+      "category": "electron",
+      "color": "#6366f1",
+      "size": 3.6,
+      "imports": [],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/settings/settings.js",
+      "path": "electron/settings/settings.js",
+      "name": "settings",
+      "type": "js",
+      "category": "electron",
+      "color": "#6366f1",
+      "size": 31.2,
+      "imports": [],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-diagram-tool-handlers.ts",
+      "path": "hooks/use-diagram-tool-handlers.ts",
+      "name": "use-diagram-tool-handlers",
+      "type": "ts",
+      "category": "hooks",
+      "color": "#8b5cf6",
+      "size": 38.4,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-dictionary.ts",
+      "path": "hooks/use-dictionary.ts",
+      "name": "use-dictionary",
+      "type": "ts",
+      "category": "hooks",
+      "color": "#8b5cf6",
+      "size": 3,
+      "imports": [],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/[lang]/layout.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-example-panel.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-input.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-message-display.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/dev-xml-simulator.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/file-preview-list.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/history-dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-config-dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-selector.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/quota-limit-toast.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/reset-warning-modal.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/save-dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/settings-dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/use-quota-manager.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-model-config.ts",
+      "path": "hooks/use-model-config.ts",
+      "name": "use-model-config",
+      "type": "ts",
+      "category": "hooks",
+      "color": "#8b5cf6",
+      "size": 38.4,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/storage.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/types/model-config.ts"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/instrumentation.ts",
+      "path": "instrumentation.ts",
+      "name": "instrumentation",
+      "type": "ts",
+      "category": "default",
+      "color": "#64748b",
+      "size": 3.6,
+      "imports": [],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/ai-config.ts",
+      "path": "lib/ai-config.ts",
+      "name": "ai-config",
+      "type": "ts",
+      "category": "lib",
+      "color": "#f59e0b",
+      "size": 2.7,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/storage.ts"
+      ],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/ai-providers.ts",
+      "path": "lib/ai-providers.ts",
+      "name": "ai-providers",
+      "type": "ts",
+      "category": "lib",
+      "color": "#f59e0b",
+      "size": 94,
+      "imports": [],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/api/chat/route.ts"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/base-path.ts",
+      "path": "lib/base-path.ts",
+      "name": "base-path",
+      "type": "ts",
+      "category": "lib",
+      "color": "#f59e0b",
+      "size": 3.8,
+      "imports": [],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/manifest.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-example-panel.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-message-display.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/settings-dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/contexts/diagram-context.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/cached-responses.ts",
+      "path": "lib/cached-responses.ts",
+      "name": "cached-responses",
+      "type": "ts",
+      "category": "lib",
+      "color": "#f59e0b",
+      "size": 89.3,
+      "imports": [],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/api/chat/route.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/dynamo-quota-manager.ts",
+      "path": "lib/dynamo-quota-manager.ts",
+      "name": "dynamo-quota-manager",
+      "type": "ts",
+      "category": "lib",
+      "color": "#f59e0b",
+      "size": 25.6,
+      "imports": [],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/api/chat/route.ts"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/i18n/config.ts",
+      "path": "lib/i18n/config.ts",
+      "name": "config",
+      "type": "ts",
+      "category": "lib",
+      "color": "#f59e0b",
+      "size": 1,
+      "imports": [],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/[lang]/layout.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/[lang]/page.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/settings-dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/proxy.ts"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/i18n/dictionaries.ts",
+      "path": "lib/i18n/dictionaries.ts",
+      "name": "dictionaries",
+      "type": "ts",
+      "category": "lib",
+      "color": "#f59e0b",
+      "size": 1.9,
+      "imports": [],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/[lang]/layout.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/i18n/utils.ts",
+      "path": "lib/i18n/utils.ts",
+      "name": "utils",
+      "type": "ts",
+      "category": "lib",
+      "color": "#f59e0b",
+      "size": 1.5,
+      "imports": [],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-input.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/history-dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-config-dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/quota-limit-toast.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/use-quota-manager.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/langfuse.ts",
+      "path": "lib/langfuse.ts",
+      "name": "langfuse",
+      "type": "ts",
+      "category": "lib",
+      "color": "#f59e0b",
+      "size": 9,
+      "imports": [],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/api/chat/route.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/api/log-feedback/route.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/api/log-save/route.ts"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/pdf-utils.ts",
+      "path": "lib/pdf-utils.ts",
+      "name": "pdf-utils",
+      "type": "ts",
+      "category": "lib",
+      "color": "#f59e0b",
+      "size": 7.6,
+      "imports": [],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-input.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/file-preview-list.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/use-file-processor.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/storage.ts",
+      "path": "lib/storage.ts",
+      "name": "storage",
+      "type": "ts",
+      "category": "lib",
+      "color": "#f59e0b",
+      "size": 3.2,
+      "imports": [],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-model-config.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/ai-config.ts"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/system-prompts.ts",
+      "path": "lib/system-prompts.ts",
+      "name": "system-prompts",
+      "type": "ts",
+      "category": "lib",
+      "color": "#f59e0b",
+      "size": 41,
+      "imports": [],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/api/chat/route.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/token-counter.ts"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/token-counter.ts",
+      "path": "lib/token-counter.ts",
+      "name": "token-counter",
+      "type": "ts",
+      "category": "lib",
+      "color": "#f59e0b",
+      "size": 4,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/system-prompts.ts"
+      ],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/types/model-config.ts",
+      "path": "lib/types/model-config.ts",
+      "name": "model-config",
+      "type": "ts",
+      "category": "lib",
+      "color": "#f59e0b",
+      "size": 30.7,
+      "imports": [],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-config-dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-model-config.ts"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/use-file-processor.tsx",
+      "path": "lib/use-file-processor.tsx",
+      "name": "use-file-processor",
+      "type": "tsx",
+      "category": "lib",
+      "color": "#f59e0b",
+      "size": 11.1,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/pdf-utils.ts"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/use-quota-manager.tsx",
+      "path": "lib/use-quota-manager.tsx",
+      "name": "use-quota-manager",
+      "type": "tsx",
+      "category": "lib",
+      "color": "#f59e0b",
+      "size": 9,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/quota-limit-toast.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-dictionary.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/i18n/utils.ts"
+      ],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/user-id.ts",
+      "path": "lib/user-id.ts",
+      "name": "user-id",
+      "type": "ts",
+      "category": "lib",
+      "color": "#f59e0b",
+      "size": 1.3,
+      "imports": [],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/api/chat/route.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/api/log-feedback/route.ts"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts",
+      "path": "lib/utils.ts",
+      "name": "utils",
+      "type": "ts",
+      "category": "lib",
+      "color": "#f59e0b",
+      "size": 172.6,
+      "imports": [],
+      "importedBy": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ai-elements/model-selector.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ai-elements/reasoning.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ai-elements/shimmer.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-message-display.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/dev-xml-simulator.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-config-dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-selector.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/alert-dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/button.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/card.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/command.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/input.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/label.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/popover.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/resizable.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/scroll-area.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/select.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/switch.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/textarea.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/tooltip.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/contexts/diagram-context.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-diagram-tool-handlers.ts"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/next.config.ts",
+      "path": "next.config.ts",
+      "name": "next.config",
+      "type": "ts",
+      "category": "default",
+      "color": "#64748b",
+      "size": 3,
+      "imports": [],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/open-next.config.ts",
+      "path": "open-next.config.ts",
+      "name": "open-next.config",
+      "type": "ts",
+      "category": "default",
+      "color": "#64748b",
+      "size": 1,
+      "imports": [],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/packages/mcp-server/src/diagram-operations.ts",
+      "path": "packages/mcp-server/src/diagram-operations.ts",
+      "name": "diagram-operations",
+      "type": "ts",
+      "category": "packages",
+      "color": "#f97316",
+      "size": 26.5,
+      "imports": [],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/packages/mcp-server/src/history.ts",
+      "path": "packages/mcp-server/src/history.ts",
+      "name": "history",
+      "type": "ts",
+      "category": "packages",
+      "color": "#f97316",
+      "size": 6.3,
+      "imports": [],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/packages/mcp-server/src/http-server.ts",
+      "path": "packages/mcp-server/src/http-server.ts",
+      "name": "http-server",
+      "type": "ts",
+      "category": "packages",
+      "color": "#f97316",
+      "size": 61.3,
+      "imports": [],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/packages/mcp-server/src/index.ts",
+      "path": "packages/mcp-server/src/index.ts",
+      "name": "index",
+      "type": "ts",
+      "category": "packages",
+      "color": "#f97316",
+      "size": 66.1,
+      "imports": [],
+      "importedBy": [],
+      "childFiles": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/packages/mcp-server/src/diagram-operations.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/packages/mcp-server/src/history.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/packages/mcp-server/src/http-server.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/packages/mcp-server/src/index.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/packages/mcp-server/src/logger.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/packages/mcp-server/src/xml-validation.ts"
+      ]
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/packages/mcp-server/src/logger.ts",
+      "path": "packages/mcp-server/src/logger.ts",
+      "name": "logger",
+      "type": "ts",
+      "category": "packages",
+      "color": "#f97316",
+      "size": 2.5,
+      "imports": [],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/packages/mcp-server/src/xml-validation.ts",
+      "path": "packages/mcp-server/src/xml-validation.ts",
+      "name": "xml-validation",
+      "type": "ts",
+      "category": "packages",
+      "color": "#f97316",
+      "size": 93.4,
+      "imports": [],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/postcss.config.mjs",
+      "path": "postcss.config.mjs",
+      "name": "postcss.config",
+      "type": "mjs",
+      "category": "default",
+      "color": "#64748b",
+      "size": 1,
+      "imports": [],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/proxy.ts",
+      "path": "proxy.ts",
+      "name": "proxy",
+      "type": "ts",
+      "category": "default",
+      "color": "#64748b",
+      "size": 6.4,
+      "imports": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/i18n/config.ts"
+      ],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/scripts/analyze-dependencies.mjs",
+      "path": "scripts/analyze-dependencies.mjs",
+      "name": "analyze-dependencies",
+      "type": "mjs",
+      "category": "scripts",
+      "color": "#84cc16",
+      "size": 37.2,
+      "imports": [],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/scripts/electron-dev.mjs",
+      "path": "scripts/electron-dev.mjs",
+      "name": "electron-dev",
+      "type": "mjs",
+      "category": "scripts",
+      "color": "#84cc16",
+      "size": 29.6,
+      "imports": [],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/scripts/prepare-electron-build.mjs",
+      "path": "scripts/prepare-electron-build.mjs",
+      "name": "prepare-electron-build",
+      "type": "mjs",
+      "category": "scripts",
+      "color": "#84cc16",
+      "size": 4.2,
+      "imports": [],
+      "importedBy": []
+    },
+    {
+      "id": "/Users/shambhavi/Desktop/next-ai-draw-io-main/scripts/test-diagram-operations.mjs",
+      "path": "scripts/test-diagram-operations.mjs",
+      "name": "test-diagram-operations",
+      "type": "mjs",
+      "category": "scripts",
+      "color": "#84cc16",
+      "size": 37.6,
+      "imports": [],
+      "importedBy": []
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-0",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/[lang]/layout.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/contexts/diagram-context.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-1",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/[lang]/layout.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-dictionary.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-2",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/[lang]/layout.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/i18n/config.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-3",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/[lang]/layout.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/i18n/dictionaries.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-4",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/[lang]/page.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-5",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/[lang]/page.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/settings-dialog.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-6",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/[lang]/page.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/resizable.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-7",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/[lang]/page.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/contexts/diagram-context.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-8",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/[lang]/page.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/i18n/config.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-9",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/api/chat/route.ts",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/ai-providers.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-10",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/api/chat/route.ts",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/cached-responses.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-11",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/api/chat/route.ts",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/dynamo-quota-manager.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-12",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/api/chat/route.ts",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/langfuse.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-13",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/api/chat/route.ts",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/system-prompts.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-14",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/api/chat/route.ts",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/user-id.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-15",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/api/log-feedback/route.ts",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/langfuse.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-16",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/api/log-feedback/route.ts",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/user-id.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-17",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/api/log-save/route.ts",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/langfuse.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-18",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/manifest.ts",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/base-path.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-19",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ai-elements/model-selector.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/command.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-20",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ai-elements/model-selector.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/dialog.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-21",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ai-elements/model-selector.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-22",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ai-elements/reasoning.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/collapsible.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-23",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ai-elements/reasoning.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-24",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ai-elements/reasoning.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ai-elements/shimmer.tsx",
+      "type": "relative"
+    },
+    {
+      "id": "edge-25",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ai-elements/shimmer.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-26",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/button-with-tooltip.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/button.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-27",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/button-with-tooltip.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/tooltip.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-28",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-example-panel.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-dictionary.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-29",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-example-panel.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/base-path.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-30",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-input.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/button-with-tooltip.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-31",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-input.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/error-toast.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-32",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-input.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/history-dialog.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-33",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-input.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-selector.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-34",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-input.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/reset-warning-modal.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-35",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-input.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/save-dialog.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-36",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-input.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/button.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-37",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-input.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/textarea.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-38",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-input.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/contexts/diagram-context.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-39",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-input.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-dictionary.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-40",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-input.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/i18n/utils.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-41",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-input.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/pdf-utils.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-42",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-input.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/file-preview-list.tsx",
+      "type": "relative"
+    },
+    {
+      "id": "edge-43",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-message-display.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ai-elements/reasoning.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-44",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-message-display.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/scroll-area.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-45",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-message-display.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-dictionary.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-46",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-message-display.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/base-path.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-47",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-message-display.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-48",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-message-display.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-example-panel.tsx",
+      "type": "relative"
+    },
+    {
+      "id": "edge-49",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-message-display.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/code-block.tsx",
+      "type": "relative"
+    },
+    {
+      "id": "edge-50",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-message-display.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/contexts/diagram-context.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-51",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/button-with-tooltip.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-52",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-input.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-53",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-config-dialog.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-54",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/reset-warning-modal.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-55",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/settings-dialog.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-56",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/contexts/diagram-context.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-57",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-diagram-tool-handlers.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-58",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-dictionary.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-59",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-model-config.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-60",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/base-path.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-61",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/cached-responses.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-62",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/i18n/utils.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-63",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/pdf-utils.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-64",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/use-file-processor.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-65",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/use-quota-manager.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-66",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-67",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-message-display.tsx",
+      "type": "relative"
+    },
+    {
+      "id": "edge-68",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/dev-xml-simulator.tsx",
+      "type": "relative"
+    },
+    {
+      "id": "edge-69",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/dev-xml-simulator.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-dictionary.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-70",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/dev-xml-simulator.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-71",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/file-preview-list.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-dictionary.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-72",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/file-preview-list.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/pdf-utils.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-73",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/history-dialog.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/button.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-74",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/history-dialog.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/dialog.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-75",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/history-dialog.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/contexts/diagram-context.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-76",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/history-dialog.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-dictionary.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-77",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/history-dialog.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/i18n/utils.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-78",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-config-dialog.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/alert-dialog.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-79",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-config-dialog.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/button.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-80",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-config-dialog.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/dialog.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-81",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-config-dialog.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/input.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-82",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-config-dialog.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/label.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-83",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-config-dialog.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/scroll-area.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-84",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-config-dialog.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/select.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-85",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-config-dialog.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/switch.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-86",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-config-dialog.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-dictionary.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-87",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-config-dialog.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/i18n/utils.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-88",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-config-dialog.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/types/model-config.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-89",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-config-dialog.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-90",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-selector.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ai-elements/model-selector.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-91",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-selector.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/button-with-tooltip.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-92",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-selector.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-dictionary.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-93",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-selector.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-94",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/quota-limit-toast.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-dictionary.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-95",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/quota-limit-toast.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/i18n/utils.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-96",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/reset-warning-modal.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/button.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-97",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/reset-warning-modal.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/dialog.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-98",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/reset-warning-modal.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-dictionary.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-99",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/save-dialog.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/button.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-100",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/save-dialog.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/dialog.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-101",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/save-dialog.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/input.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-102",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/save-dialog.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/select.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-103",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/save-dialog.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-dictionary.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-104",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/settings-dialog.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/button.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-105",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/settings-dialog.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/dialog.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-106",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/settings-dialog.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/input.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-107",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/settings-dialog.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/label.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-108",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/settings-dialog.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/select.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-109",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/settings-dialog.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/switch.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-110",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/settings-dialog.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-dictionary.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-111",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/settings-dialog.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/base-path.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-112",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/settings-dialog.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/i18n/config.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-113",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/alert-dialog.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-114",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/alert-dialog.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/button.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-115",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/button.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-116",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/card.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-117",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/command.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-118",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/command.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/dialog.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-119",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/dialog.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-120",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/input.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-121",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/label.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-122",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/popover.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-123",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/resizable.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-124",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/scroll-area.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-125",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/select.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-126",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/switch.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-127",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/textarea.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-128",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/tooltip.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-129",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/contexts/diagram-context.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-130",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/contexts/diagram-context.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/base-path.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-131",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/contexts/diagram-context.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts",
+      "type": "relative"
+    },
+    {
+      "id": "edge-132",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/dependency-graph/components/Scene.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/dependency-graph/components/Nodes.tsx",
+      "type": "relative"
+    },
+    {
+      "id": "edge-133",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/dependency-graph/components/Scene.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/dependency-graph/components/Edges.tsx",
+      "type": "relative"
+    },
+    {
+      "id": "edge-134",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/dependency-graph/components/Scene.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/dependency-graph/components/HoverTooltip.tsx",
+      "type": "relative"
+    },
+    {
+      "id": "edge-135",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/app-menu.ts",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/config-manager.ts",
+      "type": "relative"
+    },
+    {
+      "id": "edge-136",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/app-menu.ts",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/next-server.ts",
+      "type": "relative"
+    },
+    {
+      "id": "edge-137",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/app-menu.ts",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/settings-window.ts",
+      "type": "relative"
+    },
+    {
+      "id": "edge-138",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/index.ts",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/app-menu.ts",
+      "type": "relative"
+    },
+    {
+      "id": "edge-139",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/index.ts",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/config-manager.ts",
+      "type": "relative"
+    },
+    {
+      "id": "edge-140",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/index.ts",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/env-loader.ts",
+      "type": "relative"
+    },
+    {
+      "id": "edge-141",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/index.ts",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/ipc-handlers.ts",
+      "type": "relative"
+    },
+    {
+      "id": "edge-142",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/index.ts",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/next-server.ts",
+      "type": "relative"
+    },
+    {
+      "id": "edge-143",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/index.ts",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/settings-window.ts",
+      "type": "relative"
+    },
+    {
+      "id": "edge-144",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/index.ts",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/window-manager.ts",
+      "type": "relative"
+    },
+    {
+      "id": "edge-145",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/ipc-handlers.ts",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/config-manager.ts",
+      "type": "relative"
+    },
+    {
+      "id": "edge-146",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/ipc-handlers.ts",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/next-server.ts",
+      "type": "relative"
+    },
+    {
+      "id": "edge-147",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/next-server.ts",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/port-manager.ts",
+      "type": "relative"
+    },
+    {
+      "id": "edge-148",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-diagram-tool-handlers.ts",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-149",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-model-config.ts",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/storage.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-150",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-model-config.ts",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/types/model-config.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-151",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/ai-config.ts",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/storage.ts",
+      "type": "relative"
+    },
+    {
+      "id": "edge-152",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/token-counter.ts",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/system-prompts.ts",
+      "type": "relative"
+    },
+    {
+      "id": "edge-153",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/use-file-processor.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/pdf-utils.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-154",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/use-quota-manager.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/quota-limit-toast.tsx",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-155",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/use-quota-manager.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-dictionary.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-156",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/use-quota-manager.tsx",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/i18n/utils.ts",
+      "type": "aliased"
+    },
+    {
+      "id": "edge-157",
+      "source": "/Users/shambhavi/Desktop/next-ai-draw-io-main/proxy.ts",
+      "target": "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/i18n/config.ts",
+      "type": "relative"
+    }
+  ],
+  "hierarchy": {
+    "app": {
+      "name": "app",
+      "path": "app",
+      "children": {
+        "[lang]": {
+          "name": "[lang]",
+          "path": "app/[lang]",
+          "children": {
+            "about": {
+              "name": "about",
+              "path": "app/[lang]/about",
+              "children": {
+                "cn": {
+                  "name": "cn",
+                  "path": "app/[lang]/about/cn",
+                  "children": {},
+                  "files": [],
+                  "category": "app"
+                },
+                "ja": {
+                  "name": "ja",
+                  "path": "app/[lang]/about/ja",
+                  "children": {},
+                  "files": [],
+                  "category": "app"
+                }
+              },
+              "files": [],
+              "category": "app"
+            }
+          },
+          "files": [],
+          "category": "app"
+        },
+        "api": {
+          "name": "api",
+          "path": "app/api",
+          "children": {
+            "chat": {
+              "name": "chat",
+              "path": "app/api/chat",
+              "children": {},
+              "files": [],
+              "category": "api"
+            },
+            "config": {
+              "name": "config",
+              "path": "app/api/config",
+              "children": {},
+              "files": [],
+              "category": "api"
+            },
+            "log-feedback": {
+              "name": "log-feedback",
+              "path": "app/api/log-feedback",
+              "children": {},
+              "files": [],
+              "category": "api"
+            },
+            "log-save": {
+              "name": "log-save",
+              "path": "app/api/log-save",
+              "children": {},
+              "files": [],
+              "category": "api"
+            },
+            "validate-model": {
+              "name": "validate-model",
+              "path": "app/api/validate-model",
+              "children": {},
+              "files": [],
+              "category": "api"
+            },
+            "verify-access-code": {
+              "name": "verify-access-code",
+              "path": "app/api/verify-access-code",
+              "children": {},
+              "files": [],
+              "category": "api"
+            }
+          },
+          "files": [],
+          "category": "api"
+        }
+      },
+      "files": [],
+      "category": "app"
+    },
+    "components": {
+      "name": "components",
+      "path": "components",
+      "children": {
+        "ai-elements": {
+          "name": "ai-elements",
+          "path": "components/ai-elements",
+          "children": {},
+          "files": [],
+          "category": "components"
+        },
+        "ui": {
+          "name": "ui",
+          "path": "components/ui",
+          "children": {},
+          "files": [],
+          "category": "components"
+        }
+      },
+      "files": [],
+      "category": "components"
+    },
+    "contexts": {
+      "name": "contexts",
+      "path": "contexts",
+      "children": {},
+      "files": [],
+      "category": "contexts"
+    },
+    "dependency-graph": {
+      "name": "dependency-graph",
+      "path": "dependency-graph",
+      "children": {
+        "app": {
+          "name": "app",
+          "path": "dependency-graph/app",
+          "children": {},
+          "files": [],
+          "category": "default"
+        },
+        "components": {
+          "name": "components",
+          "path": "dependency-graph/components",
+          "children": {},
+          "files": [],
+          "category": "default"
+        },
+        "lib": {
+          "name": "lib",
+          "path": "dependency-graph/lib",
+          "children": {},
+          "files": [],
+          "category": "default"
+        }
+      },
+      "files": [],
+      "category": "default"
+    },
+    "edge-functions": {
+      "name": "edge-functions",
+      "path": "edge-functions",
+      "children": {
+        "api": {
+          "name": "api",
+          "path": "edge-functions/api",
+          "children": {
+            "edgeai": {
+              "name": "edgeai",
+              "path": "edge-functions/api/edgeai",
+              "children": {
+                "chat": {
+                  "name": "chat",
+                  "path": "edge-functions/api/edgeai/chat",
+                  "children": {},
+                  "files": [],
+                  "category": "default"
+                }
+              },
+              "files": [],
+              "category": "default"
+            }
+          },
+          "files": [],
+          "category": "default"
+        }
+      },
+      "files": [],
+      "category": "default"
+    },
+    "electron": {
+      "name": "electron",
+      "path": "electron",
+      "children": {
+        "main": {
+          "name": "main",
+          "path": "electron/main",
+          "children": {},
+          "files": [],
+          "category": "electron"
+        },
+        "preload": {
+          "name": "preload",
+          "path": "electron/preload",
+          "children": {},
+          "files": [],
+          "category": "electron"
+        },
+        "settings": {
+          "name": "settings",
+          "path": "electron/settings",
+          "children": {},
+          "files": [],
+          "category": "electron"
+        }
+      },
+      "files": [],
+      "category": "electron"
+    },
+    "hooks": {
+      "name": "hooks",
+      "path": "hooks",
+      "children": {},
+      "files": [],
+      "category": "hooks"
+    },
+    "lib": {
+      "name": "lib",
+      "path": "lib",
+      "children": {
+        "i18n": {
+          "name": "i18n",
+          "path": "lib/i18n",
+          "children": {},
+          "files": [],
+          "category": "lib"
+        },
+        "types": {
+          "name": "types",
+          "path": "lib/types",
+          "children": {},
+          "files": [],
+          "category": "lib"
+        }
+      },
+      "files": [],
+      "category": "lib"
+    },
+    "packages": {
+      "name": "packages",
+      "path": "packages",
+      "children": {
+        "mcp-server": {
+          "name": "mcp-server",
+          "path": "packages/mcp-server",
+          "children": {
+            "src": {
+              "name": "src",
+              "path": "packages/mcp-server/src",
+              "children": {},
+              "files": [],
+              "category": "packages"
+            }
+          },
+          "files": [],
+          "category": "packages"
+        }
+      },
+      "files": [],
+      "category": "packages"
+    },
+    "scripts": {
+      "name": "scripts",
+      "path": "scripts",
+      "children": {},
+      "files": [],
+      "category": "scripts"
+    }
+  },
+  "stats": {
+    "totalFiles": 110,
+    "totalEdges": 158,
+    "categories": {
+      "app": 8,
+      "api": 6,
+      "components": 34,
+      "contexts": 1,
+      "default": 17,
+      "electron": 13,
+      "hooks": 3,
+      "lib": 18,
+      "packages": 6,
+      "scripts": 4
+    }
+  },
+  "packages": [
+    {
+      "id": "app",
+      "name": "app",
+      "category": "app",
+      "color": "#3b82f6",
+      "nodes": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/[lang]/about/cn/page.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/[lang]/about/ja/page.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/[lang]/about/page.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/[lang]/layout.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/[lang]/page.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/api/chat/route.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/api/config/route.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/api/log-feedback/route.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/api/log-save/route.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/api/validate-model/route.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/api/verify-access-code/route.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/manifest.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/robots.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/app/sitemap.ts"
+      ],
+      "totalImports": 19,
+      "totalImportedBy": 0
+    },
+    {
+      "id": "components",
+      "name": "components",
+      "category": "components",
+      "color": "#10b981",
+      "nodes": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ai-elements/model-selector.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ai-elements/reasoning.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ai-elements/shimmer.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/button-with-tooltip.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-example-panel.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-input.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-message-display.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/chat-panel.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/code-block.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/dev-xml-simulator.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/error-toast.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/file-preview-list.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/history-dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-config-dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/model-selector.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/quota-limit-toast.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/reset-warning-modal.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/save-dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/settings-dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/alert-dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/button.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/card.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/collapsible.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/command.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/dialog.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/input.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/label.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/popover.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/resizable.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/scroll-area.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/select.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/switch.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/textarea.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/components/ui/tooltip.tsx"
+      ],
+      "totalImports": 110,
+      "totalImportedBy": 57
+    },
+    {
+      "id": "contexts",
+      "name": "contexts",
+      "category": "contexts",
+      "color": "#ec4899",
+      "nodes": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/contexts/diagram-context.tsx"
+      ],
+      "totalImports": 3,
+      "totalImportedBy": 6
+    },
+    {
+      "id": "dependency-graph",
+      "name": "dependency-graph",
+      "category": "default",
+      "color": "#64748b",
+      "nodes": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/dependency-graph/app/layout.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/dependency-graph/app/page.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/dependency-graph/components/Controls.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/dependency-graph/components/Edges.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/dependency-graph/components/HoverTooltip.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/dependency-graph/components/Nodes.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/dependency-graph/components/Scene.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/dependency-graph/lib/LayoutEngine.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/dependency-graph/lib/store.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/dependency-graph/next-env.d.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/dependency-graph/next.config.js"
+      ],
+      "totalImports": 3,
+      "totalImportedBy": 3
+    },
+    {
+      "id": "edge-functions",
+      "name": "edge-functions",
+      "category": "default",
+      "color": "#64748b",
+      "nodes": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/edge-functions/api/edgeai/chat/completions.ts"
+      ],
+      "totalImports": 0,
+      "totalImportedBy": 0
+    },
+    {
+      "id": "electron",
+      "name": "electron",
+      "category": "electron",
+      "color": "#6366f1",
+      "nodes": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/electron.d.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/app-menu.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/config-manager.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/env-loader.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/index.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/ipc-handlers.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/next-server.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/port-manager.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/settings-window.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/main/window-manager.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/preload/index.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/preload/settings.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/electron/settings/settings.js"
+      ],
+      "totalImports": 13,
+      "totalImportedBy": 13
+    },
+    {
+      "id": "hooks",
+      "name": "hooks",
+      "category": "hooks",
+      "color": "#8b5cf6",
+      "nodes": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-diagram-tool-handlers.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-dictionary.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/hooks/use-model-config.ts"
+      ],
+      "totalImports": 3,
+      "totalImportedBy": 17
+    },
+    {
+      "id": "instrumentation.ts",
+      "name": "instrumentation.ts",
+      "category": "default",
+      "color": "#64748b",
+      "nodes": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/instrumentation.ts"
+      ],
+      "totalImports": 0,
+      "totalImportedBy": 0
+    },
+    {
+      "id": "lib",
+      "name": "lib",
+      "category": "lib",
+      "color": "#f59e0b",
+      "nodes": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/ai-config.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/ai-providers.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/base-path.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/cached-responses.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/dynamo-quota-manager.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/i18n/config.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/i18n/dictionaries.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/i18n/utils.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/langfuse.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/pdf-utils.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/storage.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/system-prompts.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/token-counter.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/types/model-config.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/use-file-processor.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/use-quota-manager.tsx",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/user-id.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/lib/utils.ts"
+      ],
+      "totalImports": 6,
+      "totalImportedBy": 62
+    },
+    {
+      "id": "next.config.ts",
+      "name": "next.config.ts",
+      "category": "default",
+      "color": "#64748b",
+      "nodes": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/next.config.ts"
+      ],
+      "totalImports": 0,
+      "totalImportedBy": 0
+    },
+    {
+      "id": "open-next.config.ts",
+      "name": "open-next.config.ts",
+      "category": "default",
+      "color": "#64748b",
+      "nodes": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/open-next.config.ts"
+      ],
+      "totalImports": 0,
+      "totalImportedBy": 0
+    },
+    {
+      "id": "packages",
+      "name": "packages",
+      "category": "packages",
+      "color": "#f97316",
+      "nodes": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/packages/mcp-server/src/diagram-operations.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/packages/mcp-server/src/history.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/packages/mcp-server/src/http-server.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/packages/mcp-server/src/index.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/packages/mcp-server/src/logger.ts",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/packages/mcp-server/src/xml-validation.ts"
+      ],
+      "totalImports": 0,
+      "totalImportedBy": 0
+    },
+    {
+      "id": "postcss.config.mjs",
+      "name": "postcss.config.mjs",
+      "category": "default",
+      "color": "#64748b",
+      "nodes": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/postcss.config.mjs"
+      ],
+      "totalImports": 0,
+      "totalImportedBy": 0
+    },
+    {
+      "id": "proxy.ts",
+      "name": "proxy.ts",
+      "category": "default",
+      "color": "#64748b",
+      "nodes": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/proxy.ts"
+      ],
+      "totalImports": 1,
+      "totalImportedBy": 0
+    },
+    {
+      "id": "scripts",
+      "name": "scripts",
+      "category": "scripts",
+      "color": "#84cc16",
+      "nodes": [
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/scripts/analyze-dependencies.mjs",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/scripts/electron-dev.mjs",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/scripts/prepare-electron-build.mjs",
+        "/Users/shambhavi/Desktop/next-ai-draw-io-main/scripts/test-diagram-operations.mjs"
+      ],
+      "totalImports": 0,
+      "totalImportedBy": 0
+    }
+  ],
+  "topLevelDirs": [
+    "app",
+    "components",
+    "contexts",
+    "dependency-graph",
+    "edge-functions",
+    "electron",
+    "hooks",
+    "instrumentation.ts",
+    "lib",
+    "next.config.ts",
+    "open-next.config.ts",
+    "packages",
+    "postcss.config.mjs",
+    "proxy.ts",
+    "scripts"
+  ],
+  "metadata": {
+    "generatedAt": "2026-01-01T15:39:50.171Z",
+    "projectRoot": "/Users/shambhavi/Desktop/next-ai-draw-io-main",
+    "ignoredDirs": [
+      "node_modules",
+      ".git",
+      ".next",
+      "dist",
+      "dist-electron",
+      "build",
+      "coverage",
+      ".husky",
+      ".vscode",
+      "public",
+      "resources",
+      "docs"
+    ],
+    "analyzedExtensions": [
+      ".ts",
+      ".tsx",
+      ".js",
+      ".jsx",
+      ".mjs"
+    ]
+  }
+}
